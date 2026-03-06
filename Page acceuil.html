@@ -1,0 +1,437 @@
+<html lang="fr"> <!-- Langue du site -->
+
+<head>
+  <!-- Encodage des caractères (accents etc.) -->
+  <meta charset="utf-8">
+
+  <!-- Permet au site d’être responsive sur mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Titre affiché dans l’onglet du navigateur -->
+  <title>Tais toi</title>
+
+  <!-- Import du CSS Bootstrap (design, boutons, layout, etc.) -->
+  <link href="bootstrap.min.css" rel="stylesheet">
+  <script src="color-modes.js"></script>
+  <link href="index.css" rel="stylesheet" />
+  <meta name="theme-color" content="#712cf9" />
+  <link href="headers.css" rel="stylesheet" />
+    
+</head>
+
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="bg-dark p-3">
+
+  <div class="container d-flex align-items-center">
+
+    <!-- Nom du site -->
+    <div class="col-auto">
+      <img 
+        src="Never%20logo%20full.png" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ================= CONTENU ================= -->
+
+<!-- Menu de navigation -->
+        <ul class="nav">
+          <!-- nav = style de menu Bootstrap -->
+
+          <li class="nav-item">
+            <a href="#" class="nav-link text-secondary">Acceuil</a>
+            <!-- nav-link = style lien menu
+                 text-secondary = gris -->
+          </li>
+
+          <li class="nav-item">
+            <a href="page%20pr%C3%A9sentation.html" class="nav-link text-white">En ce moment</a>
+          </li>
+        </ul>
+  
+<main class="container-fluid my-5">
+
+<h2 class="mb-4">Tes tops du moment</h2>
+
+<!-- Musique 1 -->
+<div class="card mb-3 w-100">
+  <div class="row g-0 align-items-center">
+    <div class="bloc-musique bloc1" onclick="jouerMusique('TOUR D’IVOIRE.mp3')"
+  style="cursor:pointer;">
+
+    <!-- IMAGE -->
+    <div class="col-auto">
+      <img 
+        src="amaalu.jpg" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+
+    <!-- TEXTE -->
+    <div class="col">
+      <div class="card-body">
+
+        <h5 class="card-title">TOUR D'IVOIRE</h5>
+
+        <p class="card-text" style="color: #cfcfcf;">
+          Amaalu
+        </p>
+
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+<!-- Musique 2 -->
+<div class="card mb-3 w-100">
+  <div class="row g-0 align-items-center">
+    <div class="bloc-musique bloc2" onclick="jouerMusique('Microdose.mp3')"
+  style="cursor:pointer;">
+      
+    <!-- IMAGE -->
+    <div class="col-auto">
+      <img 
+        src="microdose.jpg" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+
+    <!-- TEXTE -->
+    <div class="col">
+      <div class="card-body">
+
+        <h5 class="card-title">Microdose</h5>
+
+        <p class="card-text" style="color: #cfcfcf;">
+          Jackson Laird
+        </p>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<h2 class="mb-4">Tu pourrais aimer</h2>
+
+  </main>
+
+  <div class="container my-5">
+
+  <!-- Ligne 1 -->
+  <div class="row align-items-start mb-4">
+
+    <!-- Bloc Artiste -->
+    <div class="card mb-3 col-6">
+      <div class="bloc-artiste text-center">
+        <img src="subarian.jpg" class="cover">
+        <h5>Subarian daredevil</h5>
+        <p></p>
+      </div>
+    </div>
+
+    <!-- Bloc Musique -->
+    <div class="card mb-3 col-6">
+      <div class="bloc-musique" onclick="jouerMusique('Nope your too late i already died.mp3')"
+  style="cursor:pointer;">
+        <img src="subarian.jpg" class="cover">
+        <h5>Nope you're too late I already died</h5>
+        <p>Subarian daredevil</p>
+      </div>
+    </div>
+
+  </div>
+    </div>
+
+
+  <!-- Ligne 2 -->
+  <div class="row align-items-start mb-4">
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-artiste text-center">
+        <img src="kaden%20mckay.jpg" class="cover">
+        <h5>Kaden mckay</h5>
+      </div>
+    </div>
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-musique" onclick="jouerMusique('Passing Through (Cant the Future Just Wait).mp3')"
+  style="cursor:pointer;">
+        <img src="Passing%20Through%20(Cant%20the%20Future%20Just%20Wait).jpg" class="cover">
+        <h5>Passing Through (Cant the Future Just Wait)</h5>
+        <p>Kaden Mcdkay</p>
+      </div>
+    </div>
+
+  </div>
+    
+  <div class="row align-items-start mb-4">
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-artiste text-center">
+        <img src="2SDoubleA.jpg" class="cover">
+        <h5>2SDoubleA</h5>
+      </div>
+    </div>
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-musique" onclick="jouerMusique('Quel%20talent%20(Tyler).mp3')"
+  style="cursor:pointer;">
+        <img src="Quel%20talent%20(Tyler).jpg" class="cover">
+        <h5>Quel Talent (Tyler)</h5>
+        <p>2SDoubleA</p>
+      </div>
+    </div>
+
+  </div>
+    
+  
+    
+    <div class="row align-items-start mb-4">
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-artiste text-center">
+        <img src="Garconprintemps.jpg" class="cover">
+        <h5>Garçon printemps</h5>
+      </div>
+    </div>
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-musique" onclick="jouerMusique('IL FAIT BEAU DEHORS.mp3')"
+  style="cursor:pointer;">
+        <img src="Ilf%C3%A9bo.jpg" class="cover">
+        <h5>IL FAIT BEAU DEHORS</h5>
+        <p>Garçon printemps</p>
+      </div>
+    </div>
+
+  </div>
+    
+    
+    <div class="row align-items-start mb-4">
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-artiste text-center">
+        <img src="Justend.jpg" class="cover">
+        <h5>Justend</h5>
+      </div>
+    </div>
+
+    <div class="card mb-3 col-6">
+      <div class="bloc-musique" onclick="jouerMusique('requiem for dream (feat. Count Draco) (demo).mp3')"
+  style="cursor:pointer;">
+        <img src="Requiem%20for%20a%20dream.jpg" class="cover">
+        <h5>Requiem for a dream</h5>
+        <p>Justend</p>
+      </div>
+    </div>
+      </div>
+  
+    
+    
+<div class="card mb-3 w-100">
+  <div class="row g-0 align-items-center">
+    <div class="bloc-musique bloc1" onclick="jouerMusique('Quel Talent (Tyler).mp3')"
+  style="cursor:pointer;">
+
+    <!-- IMAGE -->
+    <div class="col-auto">
+      <img 
+        src="Quel talent (Tyler).jpg" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+
+    <!-- TEXTE -->
+    <div class="col">
+      <div class="card-body">
+
+        <h5 class="card-title">Quel Talent (Tyler)</h5>
+        
+        <p class="card-text" style="color: #cfcfcf;">
+          2SDoubleA
+        </p>
+
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
+
+<h2 class="mb-4">Artistes émergents</h2>
+
+<div class="d-flex flex-wrap justify-content-start gap-3">
+  <div class="d-flex flex-wrap mb-3 ligne-artiste-musique">
+  <!-- Carte 1 -->
+  <div class="card fixed-card">
+    <img src="satine.jpg" alt="Cover 1">
+    <div class="card-body">
+      <h5>Satine</h5>
+    </div>
+  </div>
+  </div>
+  
+  <!-- Carte 2 -->
+  <div class="card fixed-card">
+    <img src="subarian.jpg" alt="Cover 2">
+    <div class="card-body">
+      <h5>Subarian daredevil</h5>
+    </div>
+  </div>
+
+  <!-- Carte 3 -->
+  <div class="card fixed-card">
+    <img src="kaden mckay.jpg" alt="Cover 3">
+    <div class="card-body">
+      <h5>Kaden Mckay</h5>
+    </div>
+  </div>
+      
+      <div class="card fixed-card">
+    <img src="2sDoubleA.jpg" alt="Cover 2">
+    <div class="card-body">
+      <h5>2sDoubleA</h5>
+    </div>
+  </div>
+      
+      <div class="card fixed-card">
+    <img src="Garconprintemps.jpg" alt="Cover 2">
+    <div class="card-body">
+      <h5>Garçon printemps</h5>
+    </div>
+  </div>
+      
+      <div class="card fixed-card">
+    <img src="Justend.jpg" alt="Cover 2">
+    <div class="card-body">
+      <h5>Justend</h5>
+    </div>
+  </div>
+  </div>
+    
+
+<!-- ================= BLOC MUSIQUE CLIQUABLE ================= -->
+
+<!--
+onclick appelle la fonction jouerMusique
+et lui donne le fichier audio
+-->
+
+
+  
+  <!-- ================= LECTEUR AUDIO GLOBAL ================= -->
+
+<!--
+Ce lecteur servira pour toutes les musiques du site.
+Il est caché au début.
+Il apparait quand on clique sur une musique.
+-->
+
+<audio 
+  id="lecteurAudio"
+  controls
+  style="position:fixed; bottom:10px; left:10px; width:300px; display:none;">
+
+  <!-- Source audio (sera changée en JavaScript) -->
+  <source id="sourceAudio" src="" type="audio/mpeg">
+
+  Votre navigateur ne supporte pas l'audio.
+
+</audio>
+  
+<script>
+
+/*
+Fonction appelée quand on clique sur un bloc musique
+*/
+function jouerMusique(fichier) {
+
+  const lecteur = document.getElementById("lecteurAudio");
+  const source = document.getElementById("sourceAudio");
+
+  source.src = fichier;
+
+  lecteur.load();
+  lecteur.play();
+
+  lecteur.style.display = "block";
+}
+
+</script>
+
+
+<!-- ================= FOOTER ================= -->
+  <footer class="bg-dark text-center py-4 mt-5">
+    <!-- bg-light = fond clair
+         text-center = centre texte
+         py-4 = padding vertical
+         mt-5 = marge au-dessus -->
+
+
+    <!-- Ligne séparatrice -->
+    <hr>
+
+    <!-- Copyright -->
+    <p class="text-center mb-0">
+      © 2025 Never
+    </p>
+    <!-- container = centre le contenu -->
+    
+  <div class="container">
+
+    <div class="row">
+
+      <!-- ===== Partie Contact ===== -->
+      <div class="col-md-6">
+
+        <h5>Contact</h5>
+
+        <!-- Email -->
+        <p>Email : contact@never.com</p>
+
+        <!-- Téléphone -->
+        <p>Téléphone : 01 23 45 67 89</p>
+
+      </div>
+
+
+      <!-- ===== Partie Réseaux ===== -->
+      <div class="col-md-6">
+
+        <h5>Réseaux</h5>
+
+        <!-- Liens vers réseaux -->
+        <p>
+          <a href="#" class="text-white">Instagram</a><br>
+          <a href="#" class="text-white">Twitter</a><br>
+          <a href="#" class="text-white">YouTube</a>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<script src="bootstrap.bundle.min.js"></script>
+  
+</body>
+</html>

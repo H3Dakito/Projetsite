@@ -1,0 +1,380 @@
+<!doctype html>
+<a href="#" class="d-flex align-items-center text-white text-decoration-none">
+
+  <!-- Nom du site -->
+  <div class="col-auto">
+      <img 
+        src="Never%20logo..png" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+
+</a>
+<html lang="fr"> <!-- Langue du site -->
+
+<head>
+  <!-- Encodage des caractères (accents etc.) -->
+  <meta charset="utf-8">
+
+  <!-- Permet au site d’être responsive sur mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Titre affiché dans l’onglet du navigateur -->
+  <title>Tais toi</title>
+
+  <!-- Import du CSS Bootstrap (design, boutons, layout, etc.) -->
+  <link href="bootstrap.min.css" rel="stylesheet">
+  <link href="index.css" rel="stylesheet" />
+  <meta name="theme-color" content="#712cf9" />
+  <link href="headers.css" rel="stylesheet" />
+    
+</head>
+
+<body>
+<!-- ================= LOGO BOOTSTRAP (définition cachée) ================= -->
+
+<!--
+Ce bloc SVG contient la "définition" du logo.
+Il est caché avec class="d-none".
+Il ne s'affiche pas directement sur la page.
+On va juste l'utiliser plus tard avec <use>.
+-->
+
+<svg xmlns="http://www.w3.org/2000/svg" class="d-none">
+  
+  <!--
+  <symbol> permet de définir un élément réutilisable.
+  id="bootstrap" est le nom qu'on utilisera pour l'afficher.
+  -->
+  <symbol id="bootstrap" viewBox="0 0 118 94">
+    
+    <!-- Titre interne (accessibilité) -->
+    <title>Bootstrap</title>
+
+    <!--
+    <path> contient la forme vectorielle du logo.
+    C’est le dessin du logo Bootstrap.
+    -->
+    <path fill-rule="evenodd" clip-rule="evenodd"
+      d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z">
+    </path>
+
+  </symbol>
+</svg>
+  <!-- ================= HEADER / BARRE DE NAVIGATION ================= -->
+  <header class="p-3 bg-dark">
+    <!-- p-3 = padding (espacement intérieur)
+         bg-dark = fond sombre -->
+
+    <div class="container">
+      <!-- container = centre le contenu et limite la largeur -->
+
+      <div class="d-flex flex-wrap align-items-center justify-content-between">
+        <!-- d-flex = active flexbox
+             flex-wrap = permet le retour à la ligne si écran petit
+             align-items-center = centre verticalement
+             justify-content-between = espace entre les blocs -->
+
+        <!-- Logo / Nom du site -->
+        <div class="col-auto">
+      <img 
+        src="Never%20logo%20full.png" 
+        alt="Cover musique"
+        style="width:120px; height:120px; object-fit:cover;"
+        class="rounded-start">
+    </div>
+        
+
+        <!-- Boutons à droite -->
+        <div>
+          <a href="login.html" class="btn btn-outline-light me-2">
+          Login
+          </a>
+
+          <button class="btn btn-warning">
+            <!-- btn-warning = bouton jaune Bootstrap -->
+            Sign-up
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= CONTENEUR PRINCIPAL ================= -->
+
+<div class="position-relative mx-auto" style="width: 500px;">
+  <!--
+  position-relative :
+  Sert de référence pour positionner les éléments internes en absolute.
+  Sans ça, le texte ne se placerait pas correctement sur l’image.
+
+  style="width: 400px;" :
+  Définit la largeur du bloc (tu peux changer la valeur).
+  -->
+
+  <!-- ================= IMAGE ================= -->
+
+  <img 
+    src="amaalu.jpg" 
+    class="img-fluid" 
+    alt="Description de l'image">
+  
+  <!--
+  src = chemin vers l’image
+  img-fluid = image responsive (Bootstrap)
+  alt = description pour accessibilité
+  -->
+
+  <!-- ================= TEXTE SUPERPOSÉ ================= -->
+
+  <div 
+    class="position-absolute bottom-0 start-0 w-100 h-25
+           d-flex flex-column justify-content-center align-items-center 
+           text-white"
+    style="background: rgba(0,0,0,0.3);">
+
+    <!--
+    position-absolute :
+    Permet de placer ce bloc par-dessus l’image.
+
+    w-100 h-100 :
+    Prend toute la largeur et toute la hauteur de l’image.
+
+    d-flex :
+    Active Flexbox.
+
+    flex-column :
+    Empile le texte verticalement.
+
+    justify-content-center :
+    Centre verticalement.
+
+    align-items-center :
+    Centre horizontalement.
+
+    text-white :
+    Texte blanc.
+
+    background: rgba(0,0,0,0.4) :
+    Ajoute un filtre noir transparent
+    (améliore la lisibilité du texte).
+    -->
+
+    <h2>Amaalu</h2>
+    <p>Nouvel album disponible</p>
+
+  </div>
+
+</div>
+  
+  
+  
+  
+  
+ 
+  
+  
+  
+  
+  
+  
+  
+
+  <!-- ================= CONTENU PRINCIPAL ================= -->
+  <main class="container my-5">
+    <!-- my-5 = marge verticale (haut et bas) -->
+
+    <div class="text-center">
+      <!-- text-center = centre le texte -->
+      
+     <div>
+            <div class="bd-example-snippet bd-code-snippet">
+              <div class="bd-example m-0 border-0">
+                <div class="accordion text-bg-dark" id="accordionExample">
+                  <div class="accordion-item">
+                    <h4 class="accordion-header">
+                      <button
+                        class="accordion-button"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne"
+                        aria-expanded="true"
+                        aria-controls="collapseOne"
+                      >
+                        Qu'es ce qu'on propose de différent?
+                      </button>
+                    </h4>
+                    <div
+                      id="collapseOne"
+                      class="accordion-collapse collapse show"
+                    >
+                      <div class="accordion-body">
+                        <strong
+                          >Never, c'est une plateforme qui soutient les petits créateurs émergents.</strong
+                        >
+                        On te laisse écouter ta musique habituelle, mais ici tu trouveras aussi ces petits créateurs
+                        que tu aurais peut être pas trouvé sur les autres plateformes.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h4 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo"
+                        aria-expanded="false"
+                        aria-controls="collapseTwo"
+                      >
+                        Une solution simple et accessible
+                      </button>
+                    </h4>
+                    <div
+                      id="collapseTwo"
+                      class="accordion-collapse collapse"
+                    >
+                      <div class="accordion-body">
+                        Tu t'es surement déjà demandé où es ce que les gros artistes
+                        avaient pu commencer à faire de la musique pour se faire
+                         connaitre? Et bien maintenant la réponse est simple: <strong>Never!</strong>
+
+                        On a même des pages dédiés sur les outsider musicaux, 
+                        histoire de pas trop te perdre.
+                        <a href="page%20pr%C3%A9sentation.html">
+                        <code><br> On te montre?</code>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h4 class="accordion-header">
+                      <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree"
+                        aria-expanded="false"
+                        aria-controls="collapseThree"
+                      >
+                        Un petit indicateur de popularité
+                      </button>
+                    </h4>
+                    <div
+                      id="collapseThree"
+                      class="accordion-collapse collapse"
+                    >
+                      <div class="accordion-body">
+                        <p style="color: mediumpurple;">Plus l'apparence d'un son aura un <strong>violet visible</strong></p>
+                        Plus il est en cote en ce moment!
+                        <br> Ca te permettra de comprendre un peu plus si
+                        ton artiste préféré marche ou pas.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      
+      
+
+    </div>
+  
+    
+  
+  </main>
+
+  <div class="position-relative mx-auto" style="width: 500px;">
+    
+    </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark text-center py-4 mt-5">
+    <!-- bg-light = fond clair
+         text-center = centre texte
+         py-4 = padding vertical
+         mt-5 = marge au-dessus -->
+
+
+    <!-- Ligne séparatrice -->
+    <hr>
+
+    <!-- Copyright -->
+    <p class="text-center mb-0">
+      © 2025 Never
+    </p>
+    <!-- container = centre le contenu -->
+    
+  <div class="container">
+
+    <div class="row">
+
+      <!-- ===== Partie Contact ===== -->
+      <div class="col-md-6">
+
+        <h5>Contact</h5>
+
+        <!-- Email -->
+        <p>Email : contact@never.com</p>
+
+        <!-- Téléphone -->
+        <p>Téléphone : 01 23 45 67 89</p>
+
+      </div>
+
+
+      <!-- ===== Partie Réseaux ===== -->
+      <div class="col-md-6">
+
+        <h5>Réseaux</h5>
+
+        <!-- Liens vers réseaux -->
+        <p>
+          <a href="#" class="text-white">Instagram</a><br>
+          <a href="#" class="text-white">Twitter</a><br>
+          <a href="#" class="text-white">YouTube</a>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+  <!-- ================= SCRIPT BOOTSTRAP ================= -->
+  <!-- Permet aux composants interactifs (dropdown, modal, etc.) de fonctionner -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
